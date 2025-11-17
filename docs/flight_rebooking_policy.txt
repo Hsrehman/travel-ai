@@ -1,0 +1,36 @@
+---
+category: agency_policy
+topic: Flight Rebooking Policy
+updated: 2025-01-01
+---
+
+# Flight Rebooking Policy – Internal Agency Policy
+
+## Purpose
+
+This policy establishes procedures for rebooking flights when customers need to change travel dates, times, or routes, or when flights are cancelled or significantly delayed by airlines. The purpose is to ensure efficient rebooking processes while managing customer expectations regarding availability, fees, and fare differences. This policy helps staff understand when rebooking is possible, the costs involved, and the process for coordinating with airlines. It also clarifies the difference between customer-initiated changes and airline-initiated rebooking due to operational issues.
+
+## Scope
+
+This policy applies to all flight rebooking requests, whether initiated by customers or necessitated by airline cancellations, delays, or schedule changes. It covers all airlines, fare types, and booking channels. The policy applies to individual passengers, families, and groups. Staff in customer service, operations, and sales must follow this policy. The policy works in conjunction with airline fare rules and policies, which determine rebooking options and associated fees.
+
+## Standard Procedure
+
+When a rebooking is requested, first verify the original booking details including airline, flight numbers, dates, and passenger names. Second, determine if the rebooking is customer-initiated or airline-initiated, as this affects fees and options. Third, check the fare rules for the original ticket to determine rebooking eligibility and fees. Fourth, search for alternative flights that meet the customer's needs, checking availability and pricing. Fifth, calculate the total cost including change fees, fare differences, and any processing fees. Sixth, present options to the customer with clear cost breakdowns. Seventh, obtain customer approval and payment authorization if additional fees apply. Eighth, process the rebooking with the airline according to their procedures. Ninth, confirm the new flights with the airline and provide updated confirmations to the customer. Tenth, update booking systems and customer records with new flight information.
+
+## Fees & Charges
+
+Rebooking fees vary significantly by airline and fare type. Customer-initiated rebookings typically incur change fees of 50 to 300 USD per ticket, plus any fare difference between the original and new fare. Some fare types do not permit changes, while flexible fares may allow changes with lower fees or no fees. Airline-initiated rebookings due to cancellations or significant delays are usually free, with the airline covering costs. Fare differences can be substantial, especially for last-minute changes or peak travel periods. Processing fees of 25 to 50 USD may apply for rebooking handling. Name changes are generally not permitted except for minor spelling corrections, which may incur fees. All fees and fare differences must be clearly communicated to customers before processing rebookings.
+
+## Exceptions
+
+Rebookings may be processed with reduced or waived fees in cases of airline-initiated cancellations or significant delays, medical emergencies with valid documentation, death in the family, natural disasters, or government-imposed travel restrictions. In such cases, airlines typically waive change fees, though fare differences may still apply. Some airlines offer free rebooking for certain fare types or loyalty program members. Each exception case is reviewed individually. Customers may be offered travel credits or vouchers if direct rebooking is not possible. Travel insurance may cover rebooking fees if customers have appropriate coverage. Force majeure events may allow for penalty-free rebooking depending on airline policies.
+
+## Customer Escalation Process
+
+If a customer disputes rebooking fees, availability of alternative flights, or fare differences, the case should be escalated to a supervisor for review. The supervisor will review booking details, fare rules, and customer circumstances. If the customer remains unsatisfied, escalation to customer service manager or operations manager is appropriate. Management may approve fee reductions or waivers in compelling circumstances with proper documentation. All escalation decisions must be documented. Customers have the right to request written explanations of rebooking fee calculations and fare differences. In cases where airline policies are unclear or contradictory, management will work to find the best solution for customers while protecting agency interests.
+
+## Important Notes
+
+Rebooking policies vary significantly by airline and fare type, with some bookings allowing free changes and others not permitting any modifications. Always verify airline rebooking policies before making promises to customers. Fare differences can be substantial, especially for last-minute changes, peak travel periods, or changes to different routes. Some rebookings may not be possible due to availability constraints, especially during peak seasons. Keep detailed records of all rebooking requests, approvals, and processing steps. Communicate clearly with customers about fees, fare differences, and alternative flight options. Updated confirmations should be provided to customers immediately after processing rebookings. Staff should be familiar with common airline rebooking policies to provide accurate information. Airline-initiated rebookings due to operational issues are typically handled at no cost to customers, and staff should advocate for customer interests in such situations.
+

@@ -1,0 +1,112 @@
+# Sample Questions for Travel Agency RAG System
+
+This document contains example questions you can ask the RAG system to test its knowledge and responses. These questions cover various topics including visas, airlines, travel guides, and agency policies.
+
+## Visa Questions
+
+1. What documents do I need for a UAE tourist visa as a Pakistani national?
+2. How much does a Turkey e-Visa cost for Pakistani passport holders?
+3. What is the processing time for a Saudi Arabia tourist visa?
+4. Can I extend my Qatar tourist visa if I'm already in the country?
+5. What are the common reasons for Singapore visa rejection for Pakistani nationals?
+6. Do I need a visa to visit Malaysia as a Pakistani citizen?
+7. How long can I stay in Thailand with a tourist visa?
+8. What is the validity period of a Japan tourist visa?
+9. Can I get a visa on arrival in Egypt as a Pakistani national?
+10. What are the requirements for a Schengen visa application?
+11. How much does an Azerbaijan e-Visa cost?
+12. What happens if I overstay my UAE visa?
+13. Can I apply for a multiple-entry visa to Turkey?
+14. What is the fee for a South Korea tourist visa?
+15. Do I need travel insurance for a Schengen visa application?
+
+## Airline Questions
+
+1. What is the cabin baggage allowance for Emirates Economy Class?
+2. How much does excess baggage cost on Qatar Airways?
+3. Can I change my Turkish Airlines ticket, and what are the fees?
+4. What is the checked baggage allowance for Etihad Business Class?
+5. How do I report lost baggage on British Airways?
+6. What are the pet travel policies for Saudia Airlines?
+7. Can infants travel for free on Gulf Air flights?
+8. What is the refund policy for FlyDubai tickets?
+9. How early should I check in for a PIA international flight?
+10. What sports equipment can I carry on AirBlue flights?
+11. What are the change fees for Emirates tickets?
+12. How much does it cost to add extra baggage on Turkish Airlines?
+13. What documents do I need for check-in with Qatar Airways?
+14. Can I get a refund if I cancel my British Airways ticket?
+15. What is the baggage allowance for children on Etihad flights?
+
+## Travel Guide Questions
+
+1. What is the best time to visit Dubai?
+2. What are the must-see attractions in Istanbul?
+3. Is Saudi Arabia safe for tourists?
+4. What is the local currency in Qatar and what is the exchange rate?
+5. What should I wear when visiting mosques in the UAE?
+6. What are the famous food dishes in Turkey?
+7. How do I get from the airport to the city center in Bangkok?
+8. What are the cultural customs I should know before visiting Japan?
+9. Is it safe to drink tap water in Malaysia?
+10. What are the common scams to avoid in Thailand?
+11. What is the weather like in Egypt during summer?
+12. What are the best areas to stay in Seoul?
+13. How much should I budget per day for a trip to Singapore?
+14. What are the entry requirements and airport process for Azerbaijan?
+15. What are the famous attractions in South Korea?
+
+## Agency Policy Questions
+
+1. What is your refund policy for cancelled flights?
+2. How much do you charge for processing visa applications?
+3. Can I change my travel dates after booking?
+4. What happens if I lose my travel documents?
+5. How long does it take to process a refund?
+6. What are your service fees for booking flights?
+7. Can I get urgent visa processing, and what are the fees?
+8. What is your cancellation policy for hotel bookings?
+9. How do I escalate a complaint if I'm not satisfied?
+10. Do you offer travel insurance, and what does it cover?
+11. What fees apply if I need to rebook my flight?
+12. Can I get a refund if my visa is rejected?
+13. What is your policy for handling airline cancellations?
+14. How much do you charge for making changes to my booking?
+15. What documents do I need to provide for a refund request?
+
+## Combined/Complex Questions
+
+1. I'm a Pakistani national planning to visit Dubai for 2 weeks. What visa do I need, and what are the requirements?
+2. I want to book a flight to Istanbul on Turkish Airlines. What is the baggage allowance, and can I change my dates later?
+3. I'm traveling to Saudi Arabia for Umrah. What documents do I need, and what is your visa processing time?
+4. My Emirates flight was cancelled. What are my options for rebooking, and will there be any fees?
+5. I need to cancel my trip to Thailand due to a medical emergency. What is your refund policy, and what documents do I need?
+6. I'm planning a trip to Japan. What visa do I need as a Pakistani, and what should I know about the culture and customs?
+7. I lost my Qatar Airways ticket confirmation. How can I get a replacement, and are there any fees?
+8. I want to visit multiple Schengen countries. Which embassy should I apply to, and what is the processing time?
+9. I'm traveling with my family to the UAE. What are the visa requirements for children, and what is the baggage allowance for the whole family?
+10. I need to change my travel dates for my Malaysia trip, but I also need to extend my visa. What are the fees and procedures for both?
+
+## Testing Different Response Styles
+
+1. Give me a quick answer: What is the UAE visa fee? (Testing brevity)
+2. Explain in detail the complete process for applying for a Schengen visa. (Testing detailed response)
+3. I'm confused about baggage rules. Can you explain Emirates baggage policy simply? (Testing clarity)
+4. Compare the visa requirements for UAE and Saudi Arabia for Pakistani nationals. (Testing comparison)
+5. What are the top 5 things I should know before visiting Turkey? (Testing list format)
+
+## Edge Cases and Specific Scenarios
+
+1. My passport expires in 5 months. Can I still apply for a Japan visa?
+2. I have a layover in Dubai for 8 hours. Do I need a transit visa?
+3. I'm traveling with my pet. What are the airline policies for pets?
+4. My flight was delayed by 6 hours. What are my rights and compensation options?
+5. I want to visit both Turkey and Greece. Do I need separate visas?
+6. I'm a student. Are there any discounts on visa fees?
+7. I have a medical condition. Will this affect my visa application?
+8. Can I get a refund if the airline cancels my flight due to weather?
+9. I want to extend my stay in Thailand. How do I do this, and what are the fees?
+10. What happens if I miss my flight due to a visa delay?
+
+Use these questions to test the RAG system's ability to retrieve relevant information and provide accurate, helpful responses for your travel agency voice agent.
+

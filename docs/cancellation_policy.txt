@@ -1,0 +1,36 @@
+---
+category: agency_policy
+topic: Cancellation Policy
+updated: 2025-01-01
+---
+
+# Cancellation Policy – Internal Agency Policy
+
+## Purpose
+
+This policy defines the procedures and guidelines for handling travel service cancellations, including timelines, fees, and customer communication requirements. The purpose is to ensure consistent cancellation handling across all services while protecting customer interests and agency operations. This policy helps staff understand cancellation deadlines, fee structures, and the process for processing cancellations with various suppliers. It also clarifies the difference between cancellations and modifications, and the implications of each action.
+
+## Scope
+
+This policy applies to all cancellations of travel services including flights, hotels, car rentals, tours, packages, and related services. It covers cancellations requested by customers as well as cancellations initiated by suppliers or due to external circumstances. The policy applies to all booking channels and customer types. Staff in sales, customer service, and operations must follow this policy. The policy works in conjunction with supplier terms and conditions, which may have specific cancellation requirements that take precedence.
+
+## Standard Procedure
+
+When a customer requests cancellation, first verify the booking details including booking reference, travel dates, and services to be cancelled. Second, check the cancellation deadline and policy for each service component, as these vary by supplier and fare type. Third, inform the customer of any cancellation fees, penalties, and refund amounts if applicable. Fourth, confirm the cancellation request in writing via email or written confirmation. Fifth, process the cancellation with each supplier according to their specific procedures and deadlines. Sixth, obtain cancellation confirmations from suppliers and provide these to the customer. Seventh, process any applicable refunds according to the refund policy. Eighth, update the booking system and customer records to reflect the cancellation status.
+
+## Fees & Charges
+
+Cancellation fees vary significantly by service type and timing. Airline ticket cancellations typically incur fees of 50 to 300 USD depending on the airline and fare type, with fees increasing closer to travel dates. Non-refundable tickets may not be cancellable or may only receive tax refunds. Hotel cancellations are usually free if made 24 to 48 hours before check-in, with fees of 50 to 200 USD for late cancellations or no-shows. Package tours may have cancellation fees of 10 to 25 percent of the total cost, increasing to 50 to 100 percent for cancellations within 14 days of travel. Processing fees of 25 to 50 USD may apply for cancellation handling. All fees must be clearly communicated to customers before processing cancellations.
+
+## Exceptions
+
+Cancellations may be processed with reduced or waived fees in cases of medical emergencies with valid medical certificates, death in the immediate family with death certificates, natural disasters affecting travel, supplier-initiated cancellations, visa rejections with official documentation, or government-imposed travel restrictions. In such cases, documentation must be provided, and fee waivers are subject to supplier approval. Force majeure events may allow for penalty-free cancellations, though this depends on supplier policies. Each exception case is reviewed individually. Customers may be offered travel credits or future travel vouchers instead of refunds in some circumstances. Insurance claims may cover cancellation fees if customers have purchased travel insurance with cancellation coverage.
+
+## Customer Escalation Process
+
+If a customer disputes cancellation fees or policies, the case should be escalated to a supervisor for review. The supervisor will review booking details, supplier terms, and customer circumstances. If the customer remains unsatisfied, escalation to customer service manager or operations manager is appropriate. Management may approve fee reductions or waivers in compelling circumstances with proper documentation. All escalation decisions must be documented. Customers have the right to request written explanations of cancellation fee calculations. In cases where supplier policies are unclear, management will make fair determinations balancing customer interests and agency operations.
+
+## Important Notes
+
+Cancellation deadlines are critical and vary by supplier, with airlines typically requiring cancellations 24 hours before departure for refunds, and hotels requiring 24 to 48 hours before check-in. Always verify supplier cancellation policies before making promises to customers. Some services are non-refundable and non-cancellable, which must be clearly communicated at booking. Keep detailed records of all cancellation requests, approvals, and processing steps. Communicate clearly with customers about deadlines, fees, and any applicable refunds. Cancellation confirmations from suppliers should be provided to customers for their records. Staff should be familiar with common supplier cancellation policies to provide accurate information. Late cancellations or no-shows may result in full forfeiture of payments depending on supplier terms.
+
